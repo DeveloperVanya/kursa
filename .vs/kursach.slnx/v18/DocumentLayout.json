@@ -1,0 +1,417 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\8ursa\\source\\repos\\kursach\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\views\\taskeditorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\views\\taskeditorwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\viewmodels\\testtasklistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\viewmodels\\testtasklistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\viewmodels\\taskeditorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\viewmodels\\taskeditorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\services\\logservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\services\\logservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\services\\jsondataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\services\\jsondataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\services\\formattingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\services\\formattingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\services\\exportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\services\\exportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\models\\useraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\models\\useraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\models\\testtask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\models\\testtask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\models\\formattingmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\models\\formattingmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\helpers\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\helpers\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\helpers\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\helpers\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\algorithms\\algorithms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\algorithms\\algorithms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\views\\taskeditorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\views\\taskeditorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|c:\\users\\8ursa\\source\\repos\\kursach\\kursach\\kursach.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{112CC084-8D53-6D9A-DEDF-9D0388E7A23F}|kursach\\kursach.csproj|solutionrelative:kursach\\kursach.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "kursach\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\MainWindow.xaml.cs",
+              "RelativeToolTip": "kursach\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAuwJAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T12:24:25.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\App.xaml",
+              "RelativeDocumentMoniker": "kursach\\App.xaml",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\App.xaml",
+              "RelativeToolTip": "kursach\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-15T13:29:35.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\App.xaml.cs",
+              "RelativeDocumentMoniker": "kursach\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\App.xaml.cs",
+              "RelativeToolTip": "kursach\\App.xaml.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAuwD8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:29:47.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "kursach\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\AssemblyInfo.cs",
+              "RelativeToolTip": "kursach\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T14:46:34.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskEditorWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Views\\TaskEditorWindow.xaml",
+              "RelativeDocumentMoniker": "kursach\\Views\\TaskEditorWindow.xaml",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Views\\TaskEditorWindow.xaml",
+              "RelativeToolTip": "kursach\\Views\\TaskEditorWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-15T13:32:18.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "kursach\\Views\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "kursach\\Views\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-15T13:22:29.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TestTaskListViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\ViewModels\\TestTaskListViewModel.cs",
+              "RelativeDocumentMoniker": "kursach\\ViewModels\\TestTaskListViewModel.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\ViewModels\\TestTaskListViewModel.cs",
+              "RelativeToolTip": "kursach\\ViewModels\\TestTaskListViewModel.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAcwI4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T12:34:00.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "kursach\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\MainWindow.xaml",
+              "RelativeToolTip": "kursach\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-15T12:24:47.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TaskEditorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\ViewModels\\TaskEditorViewModel.cs",
+              "RelativeDocumentMoniker": "kursach\\ViewModels\\TaskEditorViewModel.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\ViewModels\\TaskEditorViewModel.cs",
+              "RelativeToolTip": "kursach\\ViewModels\\TaskEditorViewModel.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAmwO4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:21:13.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "kursach\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "kursach\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAmwEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T12:33:46.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LogService.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Services\\LogService.cs",
+              "RelativeDocumentMoniker": "kursach\\Services\\LogService.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Services\\LogService.cs",
+              "RelativeToolTip": "kursach\\Services\\LogService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T12:33:30.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "JsonDataService.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Services\\JsonDataService.cs",
+              "RelativeDocumentMoniker": "kursach\\Services\\JsonDataService.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Services\\JsonDataService.cs",
+              "RelativeToolTip": "kursach\\Services\\JsonDataService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAswDQAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T12:33:17.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormattingService.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Services\\FormattingService.cs",
+              "RelativeDocumentMoniker": "kursach\\Services\\FormattingService.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Services\\FormattingService.cs",
+              "RelativeToolTip": "kursach\\Services\\FormattingService.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAuwH8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T12:33:04.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ExportService.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Services\\ExportService.cs",
+              "RelativeDocumentMoniker": "kursach\\Services\\ExportService.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Services\\ExportService.cs",
+              "RelativeToolTip": "kursach\\Services\\ExportService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAcwDAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T12:32:50.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "kursach\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Services\\AuthService.cs",
+              "RelativeToolTip": "kursach\\Services\\AuthService.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAwwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T12:32:35.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserAccount.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Models\\UserAccount.cs",
+              "RelativeDocumentMoniker": "kursach\\Models\\UserAccount.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Models\\UserAccount.cs",
+              "RelativeToolTip": "kursach\\Models\\UserAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T12:32:18.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TestTask.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Models\\TestTask.cs",
+              "RelativeDocumentMoniker": "kursach\\Models\\TestTask.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Models\\TestTask.cs",
+              "RelativeToolTip": "kursach\\Models\\TestTask.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAmwBwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T12:32:04.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FormattingModels.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Models\\FormattingModels.cs",
+              "RelativeDocumentMoniker": "kursach\\Models\\FormattingModels.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Models\\FormattingModels.cs",
+              "RelativeToolTip": "kursach\\Models\\FormattingModels.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAwC4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T12:31:49.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Helpers\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "kursach\\Helpers\\PasswordHasher.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Helpers\\PasswordHasher.cs",
+              "RelativeToolTip": "kursach\\Helpers\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T12:31:21.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Helpers\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "kursach\\Helpers\\BaseViewModel.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Helpers\\BaseViewModel.cs",
+              "RelativeToolTip": "kursach\\Helpers\\BaseViewModel.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wBoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T12:30:57.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Algorithms.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Algorithms\\Algorithms.cs",
+              "RelativeDocumentMoniker": "kursach\\Algorithms\\Algorithms.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Algorithms\\Algorithms.cs",
+              "RelativeToolTip": "kursach\\Algorithms\\Algorithms.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAQwGIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T12:29:57.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TaskEditorWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Views\\TaskEditorWindow.xaml.cs",
+              "RelativeDocumentMoniker": "kursach\\Views\\TaskEditorWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Views\\TaskEditorWindow.xaml.cs",
+              "RelativeToolTip": "kursach\\Views\\TaskEditorWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:32:33.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Views\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "kursach\\Views\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\Views\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "kursach\\Views\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:30:06.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "kursach.csproj",
+              "DocumentMoniker": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\kursach.csproj",
+              "RelativeDocumentMoniker": "kursach\\kursach.csproj",
+              "ToolTip": "C:\\Users\\8ursa\\source\\repos\\kursach\\kursach\\kursach.csproj",
+              "RelativeToolTip": "kursach\\kursach.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-19T08:57:06.534Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

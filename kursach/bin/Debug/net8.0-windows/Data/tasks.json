@@ -1,0 +1,44 @@
+[
+  {
+    "Id": "2e4dc593-42c7-4859-bb50-e7770f731599",
+    "QuestionText": "\u0441\u043A\u0456\u043B\u044C\u043A\u0438 \u043D\u0456\u0433 \u0443 \u043B\u044E\u0434\u0438\u043D\u0438?",
+    "SourceText": "\u0421\u0443\u043F\u0435\u0440",
+    "TopicId": "1",
+    "DifficultyLevel": 0,
+    "QuestionType": 0,
+    "FormattingStatus": 1,
+    "IsActive": true,
+    "AuthorId": "0a4a3b6f-c3bf-4490-9395-782c4e4cb922",
+    "CreatedAt": "2026-06-22T03:15:21.5835581+03:00",
+    "UpdatedAt": "2026-06-22T03:15:21.5840312+03:00",
+    "Answers": [
+      {
+        "Id": "9f0ef9d7-9108-4dc0-a285-466416657b5c",
+        "TestTaskId": "2e4dc593-42c7-4859-bb50-e7770f731599",
+        "Label": "A)",
+        "OptionText": "1",
+        "IsCorrect": false,
+        "OrderIndex": 0
+      },
+      {
+        "Id": "3d4e63b0-c204-4f07-abac-9152887ac805",
+        "TestTaskId": "2e4dc593-42c7-4859-bb50-e7770f731599",
+        "Label": "B)",
+        "OptionText": "2",
+        "IsCorrect": true,
+        "OrderIndex": 1
+      },
+      {
+        "Id": "916893de-f5df-4383-b4f6-733b55c5eb3f",
+        "TestTaskId": "2e4dc593-42c7-4859-bb50-e7770f731599",
+        "Label": "C)",
+        "OptionText": "3",
+        "IsCorrect": false,
+        "OrderIndex": 2
+      }
+    ],
+    "Tags": [],
+    "FormattingErrorCount": 0,
+    "QualityIndex": 100
+  }
+]
